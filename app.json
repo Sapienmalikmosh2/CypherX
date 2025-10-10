@@ -17,7 +17,7 @@
   "SESSION_ID": {
     "description": "Must begin with 'XPLOADER-BOT:~' or 'CYPHER-X:~'.",
     "value": "",
-    "required": false
+    "required": 'false'
   }
 },
   "buildpacks": [
